@@ -14,7 +14,11 @@ pemain dapat melakukan unlock level dan mendapatkan coin jauh lebih banyak lagi.
 **1.2. Project Scope**
 
 Pada game ini akan diimplementasikan fitur-fitur berikut:
+
 ● Fungsi tap pada object coin untuk collect coin
+
 ● Fungsi menambah coin sesuai dengan levelnya
+
 ● Fungsi upgrade level / unlock level untuk peningkatan resource
+
 ● Fungsi save dan load baik secara local maupun cloud (firebase)
