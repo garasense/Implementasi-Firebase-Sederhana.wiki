@@ -1,1 +1,0 @@
-Technical design document berdasarkan game incremental yang sudah diimplementasikan firebase 
